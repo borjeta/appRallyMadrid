@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Rallys Madrid</title>
+<meta name="description" content="Política de privacidad de Rallys Madrid: sin cuentas, datos en tu dispositivo, ubicación opcional y aproximada, anuncios de Google AdMob con tu consentimiento, y qué reciben el servidor de datos, el mapa y las tiendas.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+<nav class="nav" aria-label="Principal">
+<a href="./">Inicio</a>
+<a href="privacidad.html" aria-current="page">Privacidad</a>
+<a href="soporte.html">Ayuda y contacto</a>
+</nav>
+
+<h1>Política de privacidad</h1>
+<p class="muted">Última actualización: <time datetime="2026-12-04">4 de diciembre de 2026</time></p>
+
+<div class="resumen">
+<p><strong>En resumen.</strong> Rallys Madrid no tiene cuentas ni registro. Tus favoritas, recordatorios y filtros se guardan en tu móvil. La ubicación es opcional y, si la usas, la app la redondea a una rejilla de unos 2 km antes de enviarla a nuestro servidor para buscar pruebas cercanas. La app es gratuita y se financia con anuncios de Google AdMob: antes de mostrarlos te pedimos el consentimiento donde la ley lo exige y, en iPhone, el permiso de seguimiento; puedes cambiar tu elección cuando quieras. Aparte de esos anuncios (que, si lo permites, implican seguimiento publicitario por parte de Google), la app no incluye analítica propia.</p>
+</div>
+
+<h2>Responsable</h2>
+<p>El responsable del tratamiento es Borja Alventosa. Puedes escribirnos a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>.</p>
+
+<h2>Qué datos trata la app y para qué</h2>
+
+<h3>Sin cuentas</h3>
+<p>No hay registro, inicio de sesión ni perfil. No te pedimos nombre, correo ni teléfono.</p>
+
+<h3>Datos que se guardan solo en tu dispositivo</h3>
+<p>Para funcionar, la app guarda en tu móvil:</p>
+<ul>
+<li>tus pruebas favoritas;</li>
+<li>tus recordatorios;</li>
+<li>tus filtros de búsqueda, incluido el punto de partida que hayas elegido (un municipio o tu posición aproximada) y el radio;</li>
+<li>una copia del calendario de pruebas, para poder consultarlo sin conexión, y la última configuración de versión que recibió.</li>
+</ul>
+<p>Estos datos no se envían a nuestro servidor. Puedes borrarlos en <strong>Ajustes → Borrar datos de este dispositivo</strong> (elimina favoritas, recordatorios, filtros y la copia guardada del calendario, y cancela los avisos programados). Desinstalar la app también los elimina.</p>
+
+<h3>Ubicación (opcional)</h3>
+<ul>
+<li>La app solo te la pide si pulsas «Continuar» en la tarjeta que explica para qué sirve, y solo la usa mientras la tienes abierta. No usa la ubicación en segundo plano.</li>
+<li>La usa para ordenar las pruebas por cercanía, buscar a tu alrededor y mostrar tu zona en el mapa.</li>
+<li>En cuanto la obtiene, la app la redondea a una rejilla de 0,02 grados (celdas de unos 2 km). En Android solo se solicita ubicación aproximada y en iPhone la precisión reducida es la opción por defecto; aunque el sistema te permita conceder precisión completa, la app redondea la posición en cuanto la obtiene.</li>
+<li>Cuando buscas por radio, esa posición aproximada se envía a nuestro servidor de datos junto con tu dirección IP, como en cualquier conexión, solo para devolver las pruebas cercanas. No la guardamos ni la vinculamos contigo.</li>
+<li>Es opcional: ninguna función depende de ella. Si prefieres no compartirla, elige un municipio a mano y la búsqueda por radio funciona igual, incluso sin conexión.</li>
+<li>Puedes retirar el permiso cuando quieras en los ajustes del sistema.</li>
+</ul>
+
+<h3>Servidor de datos (Supabase)</h3>
+<p>El calendario, los documentos de cada prueba, la lista de fuentes y la configuración de versión se leen de nuestro servidor de datos, alojado en Supabase, en la región de París (Francia, Unión Europea). En cada consulta recibe tu dirección IP y la propia petición (fecha de hoy y filtros elegidos: vista, fechas, disciplinas, provincia, zona, municipio, radio y orden; y, si buscas por radio, el punto de partida aproximado). El proveedor puede registrar la dirección IP en sus registros técnicos durante un tiempo limitado (según la documentación de Supabase, los registros de la API y de la base de datos se conservan entre 1 y 7 días, según el plan contratado). No usamos esos registros para identificarte.</p>
+<p><strong>Proyecto compartido.</strong> Ese proyecto de Supabase (UE, París) lo compartimos con otra aplicación del mismo titular. Los datos de Rallys Madrid están en un esquema de base de datos separado, con sus propios permisos, y no se mezclan ni se cruzan con los de la otra aplicación: ninguna de las dos puede leer los datos de la otra. Rallys Madrid no guarda en él cuentas ni datos personales de sus usuarios; los datos de la otra aplicación se rigen por su propia política de privacidad.</p>
+
+<h3>Mapa (OpenFreeMap)</h3>
+<p>El mapa pide sus teselas a OpenFreeMap. Para ello esa entidad recibe tu dirección IP y las teselas solicitadas, que equivalen a la zona visible del mapa y al nivel de zoom. La app no le envía tu ubicación; si la has activado, el punto «Tu ubicación aproximada» se dibuja en tu dispositivo. Solo ocurre al abrir la pestaña Mapa.</p>
+
+<h3>Comprobación de actualizaciones</h3>
+<p>Al abrir la app y al volver a ella, comprueba si hay una versión nueva y si debe actualizarse para seguir usándola:</p>
+<ul>
+<li>en iPhone consulta a la App Store (<code>itunes.apple.com</code>) con el identificador de la app y el país;</li>
+<li>en Android usa la función de actualizaciones de Google Play;</li>
+<li>y lee de nuestro servidor de datos la configuración de versión.</li>
+</ul>
+<p>En estas consultas se envía tu dirección IP y poco más; no se envían datos personales tuyos. Apple y Google las tratan según sus propias políticas. Si no hay conexión, la app sigue funcionando.</p>
+
+<h3>Anuncios (Google AdMob)</h3>
+<p>Rallys Madrid muestra un banner de anuncios de Google AdMob en las pestañas Próximas y Resultados. Para servir y medir esos anuncios, el SDK de Google (Google LLC) puede recibir y tratar datos de tu dispositivo según sus propias políticas:</p>
+<ul>
+<li>tu dirección IP y, a partir de ella, una ubicación aproximada;</li>
+<li>el identificador de publicidad de tu dispositivo (IDFA en iPhone), <strong>solo si lo permites</strong> en el aviso de seguimiento de iOS;</li>
+<li>datos de publicidad (los anuncios que has visto) y de uso (toques e interacción con el anuncio);</li>
+<li>datos de rendimiento y de diagnóstico del SDK (por ejemplo, registros de fallos y tiempos de carga).</li>
+</ul>
+<p>Con esos datos se muestran anuncios, se mide su eficacia, se evita el fraude y se mejora el SDK. La app no envía a Google tu ubicación precisa, tus favoritas, recordatorios ni filtros. Al pedir los anuncios indicamos que sean aptos para todos los públicos (clasificación «G») y la app no está dirigida a niños.</p>
+<p><strong>Cómo pedimos tu elección, en este orden:</strong></p>
+<ol>
+<li><strong>Consentimiento (Google UMP).</strong> Al abrir la app por primera vez, si estás en el Espacio Económico Europeo o en el Reino Unido, verás un formulario de consentimiento para anuncios personalizados y la medición. En algunos estados de EE. UU. que lo exigen verás, en su lugar, el mensaje de Google con las opciones de privacidad de esa normativa. Si no consientes, no se piden anuncios.</li>
+<li><strong>Seguimiento (iPhone).</strong> Después, iOS te pregunta si permites que Rallys Madrid use el identificador de publicidad, <strong>solo si en el paso anterior no rechazaste los anuncios personalizados</strong>. Si los rechazaste en el formulario de consentimiento, no se te pide el permiso de seguimiento y la app no accede al identificador de publicidad. Tampoco se te pide en los estados de EE. UU. en los que se muestra el mensaje de Google con las opciones de privacidad de esa normativa, ni cuando la app no puede leer tu elección en el paso anterior. Si te lo pregunta y dices que no, la app funciona igual y verás anuncios igualmente, pero no personalizados.</li>
+<li><strong>Inicio del SDK.</strong> Solo entonces se inicia el SDK de anuncios y se piden los anuncios. Hasta ese momento no se pide ninguno.</li>
+</ol>
+<p><strong>Cómo cambiar tu decisión:</strong></p>
+<ul>
+<li>En <strong>Ajustes → Privacidad → Privacidad de los anuncios</strong> puedes revisar o cambiar tu consentimiento. Esa opción aparece solo en las regiones donde la ley exige ofrecerla (el EEE, el Reino Unido y algunos estados de EE. UU.).</li>
+<li>En iPhone, en <strong>Ajustes del sistema → Privacidad y seguridad → Seguimiento → Rallys Madrid</strong>, puedes retirar el permiso de seguimiento cuando quieras.</li>
+<li>Si ves un anuncio inapropiado u ofensivo, usa <strong>Ajustes → Privacidad → Informar de un anuncio inapropiado</strong>: abre tu aplicación de correo con un mensaje dirigido a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a> (o escríbenos directamente indicando la pantalla y la fecha). Lo revisamos y, si procede, pedimos a Google que lo bloquee.</li>
+<li>Puedes gestionar tus preferencias de anuncios personalizados de Google en <a href="https://adssettings.google.com">adssettings.google.com</a>. Cómo usa Google los datos de las aplicaciones que usan sus servicios: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</li>
+</ul>
+
+<h3>Recordatorios (notificaciones locales)</h3>
+<p>Los recordatorios se programan en tu móvil como notificaciones locales. No usan servidor de notificaciones ni identificador de dispositivo, y la app solo te pide permiso de notificaciones cuando activas el primer recordatorio.</p>
+
+<h3>Añadir al calendario, cómo llegar y compartir</h3>
+<ul>
+<li><strong>Añadir al calendario</strong> abre el formulario del sistema con los datos de la prueba. La app no lee tus eventos. Según la versión de tu sistema, este puede pedirte permiso para escribir en el calendario.</li>
+<li><strong>Cómo llegar</strong> abre la app de mapas de tu móvil (Apple Mapas en iPhone; en Android, la que tengas) con las coordenadas de la prueba. La app no le pasa tu posición.</li>
+<li><strong>Compartir</strong> usa el menú de compartir del sistema con el nombre, la fecha, el lugar y la web de la prueba. La app no sabe con quién ni por dónde lo compartes.</li>
+</ul>
+
+<h3>Enlaces externos y documentos oficiales</h3>
+<p>La ficha de cada prueba enlaza a la web del organizador, a la inscripción, a reglamentos, horarios y a clasificaciones. Esos enlaces se abren fuera de la app, en el navegador integrado del sistema, y esos sitios aplican su propia política de privacidad. Los documentos oficiales (por ejemplo, listas de inscritos y clasificaciones) pueden incluir nombres de participantes. Rallys Madrid solo enlaza a ellos: no los descarga, no los guarda ni los procesa, y no recopila nombres de pilotos, copilotos ni oficiales.</p>
+
+<h2>Resumen de lo que recibe cada tercero</h2>
+<section class="tabla" aria-label="Qué recibe cada tercero" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">Quién</th><th scope="col">Qué recibe</th><th scope="col">Cuándo</th></tr>
+</thead>
+<tbody>
+<tr><td>Supabase (nuestro servidor de datos, UE, compartido con otra app del mismo titular en un esquema separado)</td><td>IP y la petición: filtros y, si buscas por radio, punto de partida aproximado</td><td>Al abrir la app, al buscar y al renovar la copia del calendario (como máximo cada 12 horas)</td></tr>
+<tr><td>OpenFreeMap</td><td>IP y teselas pedidas (zona visible del mapa)</td><td>Al usar la pestaña Mapa</td></tr>
+<tr><td>Google AdMob (anuncios)</td><td>IP y ubicación aproximada deducida de ella; identificador de publicidad solo si lo permites; datos de publicidad, de uso, de rendimiento y de diagnóstico del SDK</td><td>Al iniciarse el SDK y al cargarse y mostrarse un anuncio, solo si hay consentimiento (donde la ley lo exige)</td></tr>
+<tr><td>App Store o Google Play</td><td>IP y lo necesario para comprobar la versión</td><td>Al abrir la app y al volver a ella</td></tr>
+<tr><td>Apple Mapas o tu app de mapas</td><td>Coordenadas de la prueba</td><td>Solo si pulsas «Cómo llegar»</td></tr>
+<tr><td>Webs de organizadores y de las fuentes</td><td>Lo que reciba cualquier sitio web que visitas (IP, navegador)</td><td>Solo si abres un enlace</td></tr>
+</tbody>
+</table>
+</section>
+<p>Algunos de estos proveedores (Apple, Google —incluido AdMob—, OpenFreeMap y, aunque aloje los datos en París, Supabase como empresa) pueden tratar datos fuera del Espacio Económico Europeo con las garantías que indican en sus propias políticas.</p>
+
+<h2>Anuncios, analítica y seguimiento</h2>
+<p>Rallys Madrid muestra anuncios de Google AdMob (ver «Anuncios» más arriba). Eso incluye seguimiento publicitario por parte de Google cuando lo permites: con tu consentimiento y, en iPhone, con tu permiso de seguimiento, Google puede usar el identificador de publicidad para mostrar anuncios personalizados. Sin ese permiso, los anuncios no se personalizan con ese identificador. Por eso, a efectos de la etiqueta de privacidad de la App Store, la app declara que hace seguimiento. Aparte de esto, la app no incluye herramientas de analítica propias, no crea perfiles de usuario ni vende tus datos.</p>
+
+<h2 id="eeuu">Residentes en estados de EE. UU.</h2>
+<p>Varias leyes de privacidad de estados de EE. UU. (por ejemplo, las de California —CCPA/CPRA—, Colorado, Connecticut, Utah, Virginia, Texas u Oregón) reconocen a sus residentes derechos sobre sus datos personales y, en particular, el derecho a <strong>excluirse de la «venta», de la «compartición» y de la publicidad dirigida</strong>. Esta sección resume cómo se aplica eso a la app; no afirma que el responsable esté sujeto a todas esas leyes.</p>
+<ul>
+<li><strong>Qué datos tratan los anuncios.</strong> Para mostrar anuncios, Google AdMob puede tratar identificadores del dispositivo (como el identificador de publicidad), datos de interacción con los anuncios (los que has visto y tus toques) y una ubicación aproximada deducida de tu dirección IP. Esos datos proceden de tu dispositivo y Google los usa para mostrar, medir y proteger los anuncios. No incluyen tu posición precisa, tus favoritas, recordatorios ni filtros.</li>
+<li><strong>No vendemos datos por dinero.</strong> No vendemos tus datos personales a cambio de dinero y no recibimos de Google datos personales tuyos. Según algunas de esas leyes, la publicidad personalizada de Google puede considerarse «venta», «compartición» o «publicidad dirigida».</li>
+<li><strong>Cómo excluirte o cambiar tu elección.</strong> En los estados donde se exige, la app te muestra el mensaje de Google con las opciones de privacidad de esa normativa, donde puedes excluirte. Puedes volver a él cuando quieras en <strong>Ajustes → Privacidad → Privacidad de los anuncios</strong> (aparece solo donde la ley exige ofrecerlo). Si te excluyes, Google limita el uso de tus datos y los anuncios dejan de personalizarse con ellos, según su documentación. En esos estados la app no muestra la petición de «Seguimiento» de Apple, de modo que el identificador de publicidad de tu iPhone no está disponible para la app.</li>
+<li><strong>Tus derechos.</strong> Conocer qué datos personales se tratan, acceder a ellos, corregirlos, borrarlos u obtener una copia, excluirte de su venta, compartición y publicidad dirigida, y no ser discriminado por ejercerlos.</li>
+<li><strong>Cómo ejercerlos.</strong> Lo que está en tu móvil puedes verlo y borrarlo tú mismo con la app, porque no lo recibimos. Para lo que trate Google, usa su política (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>) y los controles de anuncios de tu cuenta o dispositivo (<a href="https://adssettings.google.com">adssettings.google.com</a>). Si prefieres que atendamos tu solicitud, escribe a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a> indicando tu estado de residencia; podemos pedirte los datos mínimos necesarios para verificar que la solicitud es tuya y responderemos en los plazos que fije la ley aplicable.</li>
+<li><strong>Si no atendemos tu solicitud.</strong> Puedes pedir que la revisemos escribiendo a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a> con el asunto «Apelación», y también puedes dirigirte a la fiscalía general (<em>attorney general</em>) de tu estado.</li>
+<li><strong>Menores.</strong> La app no está dirigida a menores.</li>
+</ul>
+
+<h2>De dónde salen los datos de las pruebas y no afiliación</h2>
+<p>Los datos de las pruebas (nombre, fechas, lugar y organizador) los recopilamos de fuentes públicas y de los propios organizadores. Las fuentes en uso se listan siempre en la app, en <strong>Ajustes → Fuentes de los datos</strong>, y en la página de <a href="soporte.html">ayuda</a>. Rallys Madrid es una aplicación independiente: no está afiliada, patrocinada ni respaldada por la Federación Madrileña de Automovilismo, la Real Federación Española de Automovilismo, Sportity ni por ningún organizador. Sus nombres se citan solo para indicar el origen de los datos.</p>
+
+<h2>Base jurídica</h2>
+<ul>
+<li><strong>Prestación del servicio que solicitas</strong> (art. 6.1.b del RGPD): buscar y mostrar las pruebas, incluidos los filtros y el punto de partida que eliges.</li>
+<li><strong>Interés legítimo</strong> (art. 6.1.f): mantener el servicio disponible y seguro, y comprobar las actualizaciones, con los registros técnicos mínimos (como la IP) que genera cualquier conexión.</li>
+<li><strong>Tu consentimiento</strong> (art. 6.1.a y art. 22.2 de la LSSI): los permisos del sistema de ubicación y notificaciones, y el consentimiento para los anuncios (formulario de Google UMP y permiso de seguimiento de iOS), que concedes y retiras cuando quieras.</li>
+</ul>
+
+<h2>Conservación</h2>
+<p>Los datos guardados en tu dispositivo se conservan hasta que los borres o desinstales la app. No guardamos tu posición ni tus filtros en nuestro servidor. Los registros técnicos del proveedor del servidor de datos se conservan el tiempo indicado más arriba. Los datos que recibe Google por los anuncios los conserva y trata según su propia política.</p>
+
+<h2>Tus derechos</h2>
+<p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>. Respondemos sin dilación y, como máximo, en un mes. Como no tenemos cuentas, no podemos asociar a una persona los registros técnicos de una conexión; si nos escribes por este motivo, puede que te pidamos datos adicionales (por ejemplo, el momento aproximado de la consulta) para poder localizarlos. Si crees que tus datos no se tratan correctamente, puedes presentar una reclamación ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>). Si resides en un estado de EE. UU., consulta además la sección <a href="#eeuu">Residentes en estados de EE. UU.</a>.</p>
+
+<h2>Retirada de un dato o de un enlace</h2>
+<p>Si eres organizador o titular de un contenido y quieres que corrijamos o retiremos un dato de una prueba o un enlace, escríbenos a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a> indicando la prueba y el enlace. Si eres una persona que aparece en un documento oficial enlazado, el documento lo publica y controla su organizador; a nosotros puedes pedirnos que retiremos el enlace.</p>
+
+<h2>Menores</h2>
+<p>La app no pide datos personales ni crea perfiles, y no está dirigida a menores de 14 años. Pedimos a Google anuncios aptos para todos los públicos y no marcamos la app como dirigida a niños.</p>
+
+<h2>Cambios en esta política</h2>
+<p>Si cambia lo que hace la app con tus datos, actualizaremos esta página y la fecha de arriba.</p>
+
+<footer>
+<p><a href="./">Inicio</a> · <a href="soporte.html">Ayuda y contacto</a></p>
+</footer>
+</main>
+</body>
+</html>
