@@ -4,7 +4,145 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ayuda y contacto · Rallys Madrid</title>
-<meta name="description" content="Ayuda de Rallys Madrid: de dónde salen los datos, por qué una prueba no aparece o tiene otra fecha, cómo funcionan la ubicación, el radio y los recordatorios, y cómo contactar.">
+<meta name="description" content="Ayuda de Rallys Madrid: origen de los datos, pruebas o fechas que no coinciden, anuncios y privacidad, ubicación y radio, y contacto para organizadores.">
+<link rel="canonical" href="https://borjeta.github.io/appRallyMadrid/soporte.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#fffdfa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151210" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Rallys Madrid">
+<meta property="og:title" content="Ayuda y contacto · Rallys Madrid">
+<meta property="og:description" content="Preguntas frecuentes de Rallys Madrid: de dónde salen los datos, anuncios, ubicación y radio, recordatorios, resultados y cómo contactar.">
+<meta property="og:url" content="https://borjeta.github.io/appRallyMadrid/soporte.html">
+<meta property="og:image" content="https://borjeta.github.io/appRallyMadrid/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rallys Madrid: icono de la app (una chincheta con un tramo de carretera) y el texto Calendario de rallyes, subidas y slalom de Madrid">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es-ES",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Es una app oficial de una federación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Es independiente y no está afiliada a ninguna federación, plataforma de cronometraje ni organizador. Cada prueba enlaza a su web y documentos oficiales."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Necesito crear una cuenta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Tus favoritas y recordatorios se guardan solo en tu móvil."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tiene anuncios?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Es gratuita y se financia con un banner de anuncios de Google AdMob en las pestañas Próximas y Resultados. No hay compras ni suscripciones. Te pedimos el consentimiento donde la ley lo exige y, en iPhone, el permiso de seguimiento: sin consentimiento no se piden anuncios y, sin permiso de seguimiento, la app funciona igual con anuncios no personalizados (iOS solo te lo pregunta si no has rechazado los anuncios personalizados en el formulario de consentimiento). Puedes cambiar tu elección en Ajustes → Privacidad → Privacidad de los anuncios (en las regiones donde la ley lo exige) y, en iPhone, en Ajustes del sistema → Privacidad y seguridad → Seguimiento. Más detalle en la política de privacidad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿De dónde salen los datos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "De fuentes públicas y de los propios organizadores: calendarios de federaciones y de plataformas de cronometraje, y las webs y documentos oficiales de cada prueba. Tomamos solo hechos básicos (nombre, fechas, lugar y organizador) y enlazamos a los documentos originales; no los copiamos ni los alojamos. Las fuentes en uso aparecen en la app, en Ajustes → Fuentes de los datos. El calendario se actualiza de forma automática, normalmente una o dos veces al día."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué no aparece una prueba que conozco?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Una prueba solo se muestra cuando tiene el día confirmado, un lugar identificable y datos coherentes entre las fuentes. Si una fuente solo da el mes, o dos fuentes no coinciden, la prueba no se publica hasta que se aclare. Las pruebas nuevas suelen aparecer algunas semanas antes de celebrarse, cuando el organizador las anuncia. Y la app cubre unas disciplinas concretas (las de la lista de arriba); circuitos, karting, drift o concentraciones quedan fuera. Si falta una prueba que debería estar, escríbenos con un enlace a su web."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué una prueba tiene una fecha o un lugar distintos a los que conozco?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Las fechas cambian y las fuentes no siempre se actualizan a la vez. Cuando la organización suspende, aplaza o cancela una prueba, la app lo indica en la ficha. El lugar es el del parque de asistencia cuando se conoce; si no, es el centro del municipio y la ficha lo avisa («ubicación aproximada»). Comprueba siempre la web oficial de la prueba, a la que enlaza cada ficha. Si detectas un error, avísanos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo funcionan el radio y la ubicación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En Buscar y filtrar eliges un punto de partida (tu ubicación o un municipio) y un radio en kilómetros; la lista y el mapa muestran las pruebas dentro de ese radio y puedes ordenarlas por distancia. La ubicación es opcional y solo se usa mientras tienes la app abierta. La app la redondea a una rejilla de unos 2 km antes de enviarla a nuestro servidor, solo para buscar pruebas cercanas. Si prefieres no compartirla, elige un municipio a mano: funciona igual. Más detalles en la política de privacidad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo funcionan los recordatorios?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En la ficha de una prueba puedes elegir «1 día antes» o «El mismo día». El aviso llega hacia las 8:00 (hora de Madrid). Se programa en tu móvil, sin servidor, y si cambia la fecha de la prueba se ajusta solo. En Android la hora es aproximada y el aviso puede retrasarse. Hace falta que permitas las notificaciones, y puedes concederlo o retirarlo en los ajustes del sistema."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué son los «resultados» de la app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La pestaña Resultados lista las pruebas ya celebradas que tienen clasificación o tiempos publicados. La app no muestra los resultados dentro de ella: enlaza a los documentos y webs oficiales de los organizadores, que se abren fuera de la app y pueden incluir nombres de participantes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Funciona sin conexión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí: guarda una copia del calendario y muestra «Datos del [fecha]». Los documentos oficiales, los enlaces y el mapa necesitan conexión. Elegir un municipio como punto de partida funciona también sin conexión."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué la app me pide actualizar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cuando hay una versión nueva en la tienda, la app puede pedirte que la instales para seguir usándola, de modo que todos tengamos el mismo calendario y la misma lógica de fechas. Si no hay conexión, o si la tienda no responde, la app sigue funcionando."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "He visto un anuncio inapropiado: ¿cómo lo comunico?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En Ajustes → Privacidad → Informar de un anuncio inapropiado: abre tu aplicación de correo con un mensaje preparado para borjawebspubli@gmail.com. Indica, si puedes, en qué pestaña lo viste y cuándo. También puedes escribirnos directamente. Lo revisamos y, si procede, pedimos a Google que lo bloquee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo borro mis datos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No hay cuentas: tus favoritas, recordatorios y filtros están solo en tu móvil. En Ajustes → Borrar datos de este dispositivo los eliminas, y desinstalar la app también. Más información en la política de privacidad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy organizador o aparezco en un documento: ¿cómo pido que se retire un dato o un enlace?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Escribe a borjawebspubli@gmail.com indicando la prueba y el dato o enlace en cuestión. Lo revisamos sin dilación y, si procede, lo corregimos o lo retiramos. Los documentos oficiales (inscritos, clasificaciones, reglamentos) los publica y controla cada organizador; la app solo enlaza a ellos y puede retirar el enlace."
+      }
+    }
+  ]
+}
+</script>
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
@@ -22,6 +160,15 @@
 <p>Para dudas, errores en los datos de una prueba o sugerencias, escribe a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>. Si es un error en una prueba, indica su nombre y la fecha, y si puedes, un enlace a la web oficial que lo confirma. También puedes pedirnos que retiremos un dato o un enlace (ver más abajo).</p>
 
 <h2>Preguntas frecuentes</h2>
+
+<h3>¿Es una app oficial de una federación?</h3>
+<p>No. Es independiente y no está afiliada a ninguna federación, plataforma de cronometraje ni organizador. Cada prueba enlaza a su web y documentos oficiales.</p>
+
+<h3>¿Necesito crear una cuenta?</h3>
+<p>No. Tus favoritas y recordatorios se guardan solo en tu móvil.</p>
+
+<h3 id="anuncios">¿Tiene anuncios?</h3>
+<p>Sí. Es gratuita y se financia con un banner de anuncios de Google AdMob en las pestañas Próximas y Resultados. No hay compras ni suscripciones. Te pedimos el consentimiento donde la ley lo exige y, en iPhone, el permiso de seguimiento: sin consentimiento no se piden anuncios y, sin permiso de seguimiento, la app funciona igual con anuncios no personalizados (iOS solo te lo pregunta si no has rechazado los anuncios personalizados en el formulario de consentimiento). Puedes cambiar tu elección en <strong>Ajustes → Privacidad → Privacidad de los anuncios</strong> (en las regiones donde la ley lo exige) y, en iPhone, en Ajustes del sistema → Privacidad y seguridad → Seguimiento. Más detalle en la <a href="privacidad.html#anuncios">política de privacidad</a>.</p>
 
 <h3>¿De dónde salen los datos?</h3>
 <p>De fuentes públicas y de los propios organizadores: calendarios de federaciones y de plataformas de cronometraje, y las webs y documentos oficiales de cada prueba. Tomamos solo hechos básicos (nombre, fechas, lugar y organizador) y enlazamos a los documentos originales; no los copiamos ni los alojamos. Las fuentes en uso aparecen en la app, en <strong>Ajustes → Fuentes de los datos</strong>. El calendario se actualiza de forma automática, normalmente una o dos veces al día.</p>

@@ -67,6 +67,10 @@ a:focus-visible, [tabindex]:focus-visible {
 
 .nav a[aria-current="page"] { color: var(--fg); font-weight: 600; text-decoration: none; }
 
+.cabecera { display: flex; align-items: center; gap: 1rem; margin: 1rem 0 .5rem; }
+.cabecera h1 { margin: 0; }
+.icono { flex: none; border-radius: 16px; }
+
 .muted { color: var(--muted); }
 
 .resumen {

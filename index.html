@@ -3,8 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rallys Madrid · Calendario de rallyes y pruebas de Madrid</title>
-<meta name="description" content="Rallys Madrid es una app gratuita, con anuncios, con el calendario de rallyes, tramos cronometrados, subidas, slalom y otras pruebas de automovilismo de Madrid y alrededores.">
+<title>Rallys Madrid: calendario de rallyes, subidas y slalom</title>
+<meta name="description" content="App para iPhone, gratuita con anuncios: calendario de rallyes, rallysprint, subidas, slalom y tramos de Madrid, con mapa y búsqueda por radio.">
+<link rel="canonical" href="https://borjeta.github.io/appRallyMadrid/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#fffdfa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151210" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Rallys Madrid">
+<meta property="og:title" content="Rallys Madrid: calendario de rallyes, subidas y slalom">
+<meta property="og:description" content="Pruebas de Madrid y alrededores en mapa y calendario. Busca por municipio y radio, guarda favoritas y programa recordatorios. Gratuita, con anuncios.">
+<meta property="og:url" content="https://borjeta.github.io/appRallyMadrid/">
+<meta property="og:image" content="https://borjeta.github.io/appRallyMadrid/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rallys Madrid: icono de la app (una chincheta con un tramo de carretera) y el texto Calendario de rallyes, subidas y slalom de Madrid">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://borjeta.github.io/appRallyMadrid/#sitio",
+      "url": "https://borjeta.github.io/appRallyMadrid/",
+      "name": "Rallys Madrid",
+      "inLanguage": "es-ES"
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://borjeta.github.io/appRallyMadrid/#app",
+      "name": "Rallys Madrid",
+      "description": "App para iPhone, gratuita con anuncios, que reúne el calendario de rallyes, rallysprint, tramos cronometrados, subidas, slalom, autocross, todoterreno y regularidad de Madrid y alrededores, con mapa, búsqueda por radio, favoritos y recordatorios.",
+      "url": "https://borjeta.github.io/appRallyMadrid/",
+      "image": "https://borjeta.github.io/appRallyMadrid/og.png",
+      "applicationCategory": "SportsApplication",
+      "operatingSystem": "iOS",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "description": "Gratuita, con anuncios de Google AdMob; sin compras ni suscripciones"
+      },
+      "author": { "@type": "Person", "name": "Borja Alventosa" },
+      "featureList": [
+        "Próximas pruebas por fecha o por cercanía",
+        "Mapa y calendario mensual",
+        "Búsqueda por municipio y radio en kilómetros, sin dar la ubicación",
+        "Enlaces a documentos y resultados oficiales de cada prueba",
+        "Favoritos, recordatorios y añadir al calendario"
+      ]
+    }
+  ]
+}
+</script>
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
@@ -15,8 +72,11 @@
 <a href="soporte.html">Ayuda y contacto</a>
 </nav>
 
+<header class="cabecera">
+<img class="icono" src="apple-touch-icon.png" width="72" height="72" alt="Icono de Rallys Madrid: una chincheta con un tramo de carretera">
 <h1>Rallys Madrid</h1>
-<p>El calendario de rallyes y pruebas de automovilismo de Madrid y alrededores, en tu móvil.</p>
+</header>
+<p><strong>Rallys Madrid</strong> es una app para iPhone, gratuita con anuncios, que reúne el calendario de rallyes, rallysprint, tramos cronometrados, subidas, slalom, autocross, todoterreno y regularidad de Madrid y alrededores (Guadalajara, Toledo, Ávila, Segovia y Cuenca): fechas, lugar, mapa, búsqueda por radio y enlaces a los documentos y resultados oficiales de cada prueba. Es una aplicación independiente: no es una prueba ni un campeonato, y no está afiliada a ninguna federación ni organizador.</p>
 
 <h2>Qué hace la app</h2>
 <ul>
@@ -27,6 +87,18 @@
 <li>Puedes marcar favoritas, programar un recordatorio, añadir la prueba a tu calendario, compartirla o abrir cómo llegar en tu app de mapas.</li>
 <li>Sin conexión, muestra la última copia guardada del calendario.</li>
 </ul>
+
+<h2>Preguntas rápidas</h2>
+<h3>¿Necesito dar mi ubicación?</h3>
+<p>No. Para buscar cerca puedes usar tu ubicación (opcional) o elegir un municipio y un radio en kilómetros.</p>
+<h3>¿Es una app oficial de una federación?</h3>
+<p>No. Es independiente y no está afiliada a ninguna federación, plataforma de cronometraje ni organizador. Cada prueba enlaza a su web y documentos oficiales.</p>
+<h3>¿Cómo veo los resultados?</h3>
+<p>La app enlaza a la clasificación oficial publicada por el organizador; se abre fuera de la app.</p>
+<h3>¿Necesito crear una cuenta?</h3>
+<p>No. Tus favoritas y recordatorios se guardan solo en tu móvil.</p>
+<h3 id="anuncios">¿Tiene anuncios?</h3>
+<p>Sí. Es gratuita y se financia con un banner de anuncios de Google AdMob en las pestañas Próximas y Resultados. No hay compras ni suscripciones. Te pedimos el consentimiento donde la ley lo exige y, en iPhone, el permiso de seguimiento; puedes cambiarlo en Ajustes → Privacidad → Privacidad de los anuncios. Más detalle en la <a href="privacidad.html#anuncios">política de privacidad</a>.</p>
 
 <h2>Datos y fuentes</h2>
 <p>Rallys Madrid recopila hechos básicos (nombre, fechas, lugar y organizador) de fuentes públicas y enlaza a los documentos originales: no los copia ni los aloja. Los resultados y clasificaciones son los oficiales de cada organizador y se abren fuera de la app.</p>
